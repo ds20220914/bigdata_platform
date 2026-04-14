@@ -20,9 +20,9 @@ During the course, the following types of tasks were completed:
 • Optional Stream Processing
 
 Technologies used: 
-Apache Spark
-Hadoop / HDFS
-Python
-Docker
-Apache Airflow (jos käytetty)
-Git & GitHub
+• Apache Spark
+• Hadoop / HDFS
+• Python
+• Docker
+• Apache Airflow 
+• Git & GitHub
