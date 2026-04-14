@@ -11,18 +11,18 @@ During the course, the following types of tasks were completed:
 - Implementing batch data processing jobs using Spark to handle large datasets efficiently.
 - Data Pipeline Development
 - Building end-to-end data pipelines, including data ingestion, transformation, and storage.
-• Working with Distributed Systems
-• Running and managing jobs in a distributed computing environment.
-• Data Storage Solutions
-• Using distributed storage systems such as HDFS or cloud-based storage.
-• Performance and Scalability
-• Optimizing data processing tasks for better performance and scalability.
-• Optional Stream Processing
+- Working with Distributed Systems
+- Running and managing jobs in a distributed computing environment.
+- Data Storage Solutions
+- Using distributed storage systems such as HDFS or cloud-based storage.
+- Performance and Scalability
+- Optimizing data processing tasks for better performance and scalability.
+- Optional Stream Processing
 
 Technologies used: 
-• Apache Spark
-• Hadoop / HDFS
-• Python
-• Docker
-• Apache Airflow 
+- Apache Spark
+- Hadoop / HDFS
+- Python
+- Docker
+- Apache Airflow 
 • Git & GitHub
