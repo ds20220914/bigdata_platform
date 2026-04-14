@@ -7,10 +7,10 @@ It focuses on handling large datasets using distributed computing frameworks and
 
 
 During the course, the following types of tasks were completed:
-• Data Processing with Apache Spark
-• Implementing batch data processing jobs using Spark to handle large datasets efficiently.
-• Data Pipeline Development
-• Building end-to-end data pipelines, including data ingestion, transformation, and storage.
+- Data Processing with Apache Spark
+- Implementing batch data processing jobs using Spark to handle large datasets efficiently.
+- Data Pipeline Development
+- Building end-to-end data pipelines, including data ingestion, transformation, and storage.
 • Working with Distributed Systems
 • Running and managing jobs in a distributed computing environment.
 • Data Storage Solutions
